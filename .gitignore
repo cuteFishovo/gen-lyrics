@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+separated/
+models/
+_demucs_err.txt
